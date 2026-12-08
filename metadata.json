@@ -1,0 +1,6 @@
+{
+  "name": "Spoorweg Utrecht - Tiel 3D",
+  "description": "3D Dutch railway simulator driving NS SLT Sprinter and NS VIRM double-decker trains from Utrecht Centraal to Tiel with animated railroad crossings, realistic train physics, dynamic weather, passenger missions, and engine upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
